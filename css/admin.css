@@ -1,0 +1,216 @@
+@charset "utf-8";
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d0d1a;
+  color: #fff;
+}
+
+header {
+  background: #1a1a2e;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #ffcc00;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #00ffcc;
+}
+
+#auth-nav a {
+  color: #ff6b6b;
+  font-weight: 500;
+}
+
+.admin-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.property-form, .property-list {
+  background: #1a1a2e;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.property-form h2, .property-list h2 {
+  color: #00ffcc;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+/* Enhanced Form Styling */
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-row input {
+  flex: 1;
+}
+
+.property-form input, 
+.property-form textarea {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #0d0d1a;
+  color: #fff;
+}
+
+.property-form button {
+  background: #ffcc00;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.property-form button:hover {
+  background: #ffaa00;
+}
+
+.property-item {
+  background: #0d0d1a;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.property-item img {
+  width: 100px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 15px;
+}
+
+.property-item h3 {
+  margin: 0;
+  color: #ffcc00;
+}
+
+.property-item p {
+  margin: 3px 0;
+}
+
+/* Enhanced Admin Styles */
+.property-details {
+  flex: 1;
+}
+
+.property-details h3 {
+  color: #ffcc00;
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+}
+
+.property-details p {
+  margin: 5px 0;
+  color: #ddd;
+  font-size: 0.9rem;
+}
+
+.property-details strong {
+  color: #00ffcc;
+}
+
+.status-active {
+  color: #2ed573;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: #ffa502;
+  font-weight: bold;
+}
+
+.status-sold {
+  color: #ff4757;
+  font-weight: bold;
+}
+
+.property-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.property-actions button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.btn-edit {
+  background: #00ffcc;
+  color: #000;
+}
+
+.btn-edit:hover {
+  background: #00ccaa;
+}
+
+.btn-delete {
+  background: #ff4757;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #ff3742;
+}
+
+.btn-activate {
+  background: #2ed573;
+  color: white;
+}
+
+.btn-activate:hover {
+  background: #26d060;
+}
+
+.form-note {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+  font-size: 1.1rem;
+}

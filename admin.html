@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - NexusPlay</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <nav>
+      <a href="NexusPlay.html">Home</a>
+      <a href="trading.html">Trading</a>
+      <a href="login.html">Logout</a>
+    </nav>
+  </header>
+
+  <main class="admin-container">
+    <!-- Admin Controls -->
+    <section class="admin-controls">
+      <h2>Admin Controls</h2>
+      <div class="controls-grid">
+        <div>
+          <button id="admin-connect-wallet-btn">Connect Wallet</button>
+          <button id="admin-fund-pm-btn" style="display:none;">Fund PM (0.2 ETH)</button>
+          <div class="hint">Funds PropertyManager for sell liquidity.</div>
+        </div>
+        <div>
+          <h3>Liquidity Reserve</h3>
+          <input type="number" id="admin-reserve-bps" placeholder="Reserve bps (0-5000)">
+          <button id="admin-update-reserve-btn">Set Reserve</button>
+          <div id="admin-reserve-result" class="result"></div>
+        </div>
+        <div>
+          <h3>Recovery Tools</h3>
+          <button id="admin-relist-all-btn">Relist All Missing</button>
+          <div class="hint">Use after truffle migrate --reset</div>
+          <div id="admin-relist-result" class="result"></div>
+        </div>
+      </div>
+    </section>
+    <!-- Property Listing Form -->
+    <section class="property-form">
+      <h2>List a New Property</h2>
+      <form id="property-form">
+        <input type="text" id="prop-name" placeholder="Property Name" required>
+        <input type="number" id="prop-price" placeholder="Price per Share (credits)" required>
+        <input type="number" id="prop-dividend" placeholder="Dividend per Share" required>
+        <input type="url" id="prop-image" placeholder="Image URL (optional)">
+        <textarea id="prop-desc" placeholder="Short Description"></textarea>
+        <button type="submit">Add Property</button>
+      </form>
+    </section>
+
+    <!-- Property List -->
+    <section class="property-list">
+      <h2>Current Properties</h2>
+      <div id="property-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 NexusPlay. Admin Dashboard.</p>
+  </footer>
+  <!-- Transaction History -->
+  <section class="admin-transactions" style="max-width:1200px;margin:20px auto;">
+    <h2>Transaction History</h2>
+    <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
+      <select id="tx-type-filter">
+        <option value="">All Types</option>
+        <option value="share_purchase">Share Purchase</option>
+        <option value="share_sale">Share Sale</option>
+        <option value="dividend_distribution">Dividend Distribution</option>
+        <option value="dividend_claim">Dividend Claim</option>
+        <option value="property_listing">Property Listing</option>
+      </select>
+      <button id="admin-refresh-transactions">Refresh</button>
+    </div>
+    <div id="admin-transactions-list" class="result" style="min-height:48px;padding:8px;border:1px solid #333;border-radius:8px;"></div>
+  </section>
+  <script src="js/api-service.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/web3@4.16.0/dist/web3.min.js"></script>
+  <script src="js/web3-service.js"></script>
+  <script src="js/nav-auth.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

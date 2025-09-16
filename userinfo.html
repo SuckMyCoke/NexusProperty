@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NexusPlay</title>
+    <link rel="icon" href="img/Logo.jpg" type="image/jpg">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/userinfo.css">
+</head>
+
+<body>
+    <div class="topbackground">
+        <img src="img/topbackground.jpg" alt="NexusPlay" id="topbackgroundimg" />
+        <nav class="top">
+            <ul>
+                <li class="picture-menu">
+                    <img src="img/menu.jpg" alt="Menu" class="menu-icon">
+                    <div class="menu-links">
+                        <a href="discussion.html">Discussion</a>
+                        <a href="cart.html">Cart</a>
+                        <a href="support.html">Support</a>
+                        <a href="userinfo.html">User Info</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">SignUp</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="centertop">
+        <nav>
+            <ul style="list-style-type: none">
+                <li><a href="NexusPlay.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="promotion.html">Promotion</a></li>
+                <li><a href="new.html">News</a></li>
+            </ul>
+        </nav>
+    </div>
+
+        <main class="profile-container">
+            <section class="profile-card">
+                <div class="profile-header">
+                    <img src="img/pciture.jpg" alt="Avatar" id="profile-avatar" class="avatar" />
+                    <div>
+                        <h2 id="profile-name">—</h2>
+                        <p id="profile-role" class="muted">Role: —</p>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <p id="profile-email">—</p>
+                    <p id="profile-phone">—</p>
+                    <p id="profile-joined" class="muted">—</p>
+                </div>
+            </section>
+
+            <section class="profile-card">
+                <h3>Preferences</h3>
+                <p id="profile-preferences">—</p>
+            </section>
+
+            <section class="profile-card">
+                <h3>Edit Profile</h3>
+                <form id="profile-form" class="form">
+                    <div class="grid">
+                        <input type="text" id="firstName" placeholder="First Name">
+                        <input type="text" id="lastName" placeholder="Last Name">
+                        <input type="tel" id="phone" placeholder="Phone">
+                        <select id="currency">
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                            <option value="MYR">MYR</option>
+                        </select>
+                        <select id="notifications">
+                            <option value="true">Notifications On</option>
+                            <option value="false">Notifications Off</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Save Changes</button>
+                </form>
+            </section>
+
+            <section class="profile-card">
+                <h3>Recent Transactions</h3>
+                <div id="tx-list" class="tx-list">Loading...</div>
+            </section>
+        </main>
+
+    <script src="js/api-service.js"></script>
+    <script src="js/nav-auth.js"></script>
+    <script src="js/userinfo.js"></script>
+
+</body>
+
+</html>

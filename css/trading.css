@@ -1,0 +1,420 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d0d1a;
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  background: #1a1a2e;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  color: #ffcc00;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #ccc;
+  text-decoration: none;
+}
+
+nav a.active, nav a:hover {
+  color: #00ffcc;
+}
+
+.trading-container {
+  padding: 40px;
+}
+
+.market, #portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.asset, .portfolio-item {
+  background: #1a1a2e;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ffcc00;
+  color: #000;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ffaa00;
+}
+
+#transaction-history {
+  background: #1a1a2e;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+#transaction-history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#transaction-history li {
+  padding: 8px;
+  border-bottom: 1px solid #333;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+#transaction-history li:last-child {
+  border-bottom: none;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ffcc00;
+  color: #000;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ffaa00;
+}
+.asset input {
+  margin: 10px 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  width: 80%;
+  text-align: center;
+  background: #0d0d1a;
+  color: #fff;
+}
+
+.asset input:focus {
+  outline: 2px solid #ffcc00;
+}
+
+/* Web3 Trading Enhancements */
+
+/* Enhanced asset cards */
+.asset {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 2rem;
+  margin: 1rem 0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.asset:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 204, 0, 0.1);
+  border-color: #ffcc00;
+}
+
+.asset.highlighted {
+  border-color: #ffcc00;
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+  animation: highlight 2s ease-in-out;
+}
+
+@keyframes highlight {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.3); 
+  }
+  50% { 
+    box-shadow: 0 0 30px rgba(255, 204, 0, 0.6); 
+  }
+}
+
+.asset-info {
+  margin-bottom: 1.5rem;
+}
+
+.asset-info h3 {
+  color: #ffcc00;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.asset-info .description {
+  color: #ccc;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.trading-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 300px;
+}
+
+.buy-btn, .sell-btn {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.buy-btn {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+}
+
+.buy-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #218838, #1bb391);
+  transform: translateY(-2px);
+}
+
+.sell-btn {
+  background: linear-gradient(135deg, #dc3545, #fd7e14);
+  color: white;
+}
+
+.sell-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #c82333, #e8590c);
+  transform: translateY(-2px);
+}
+
+.buy-btn:disabled, .sell-btn:disabled {
+  background: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Portfolio section */
+.portfolio-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 1px solid #333;
+}
+
+.portfolio-header h3 {
+  color: #ffcc00;
+  margin: 0 0 0.5rem 0;
+}
+
+.total-value {
+  font-size: 1.2rem;
+  color: #28a745;
+  font-weight: bold;
+  margin: 0;
+}
+
+.portfolio-investments {
+  display: grid;
+  gap: 1rem;
+}
+
+.portfolio-item {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover {
+  transform: translateY(-2px);
+  border-color: #ffcc00;
+}
+
+.portfolio-item h4 {
+  color: #ffcc00;
+  margin: 0 0 1rem 0;
+}
+
+.investment-return {
+  font-weight: bold;
+  margin: 0.5rem 0 0 0;
+}
+
+.investment-return.positive {
+  color: #28a745;
+}
+
+.investment-return.negative {
+  color: #dc3545;
+}
+
+/* Transaction history */
+.transaction-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.transaction-item {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1rem;
+  border-left: 4px solid #666;
+}
+
+.transaction-item.buy {
+  border-left-color: #28a745;
+}
+
+.transaction-item.sell {
+  border-left-color: #dc3545;
+}
+
+.tx-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.tx-type {
+  background: #333;
+  color: #fff;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.tx-type:where(.transaction-item.buy *) {
+  background: #28a745;
+}
+
+.tx-type:where(.transaction-item.sell *) {
+  background: #dc3545;
+}
+
+.tx-date {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.tx-details p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.tx-hash {
+  color: #888;
+  font-family: monospace;
+  font-size: 0.8rem;
+}
+
+/* Authentication required */
+.auth-required {
+  text-align: center;
+  padding: 3rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 15px;
+  border: 1px solid #333;
+  margin: 2rem 0;
+}
+
+.auth-required h2 {
+  color: #ffcc00;
+  margin-bottom: 1rem;
+}
+
+.auth-required p {
+  color: #ccc;
+  margin-bottom: 2rem;
+}
+
+.auth-required .btn {
+  margin: 0.5rem;
+  padding: 12px 24px;
+  font-size: 1rem;
+}
+
+/* Empty portfolio */
+.empty-portfolio {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.empty-portfolio h3 {
+  color: #ffcc00;
+  margin-bottom: 1rem;
+}
+
+.empty-portfolio p {
+  color: #ccc;
+  margin: 0.5rem 0;
+}
+
+.login-required {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.login-required a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-required a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .trading-controls {
+    padding: 1rem;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  
+  .asset {
+    padding: 1rem;
+  }
+  
+  .portfolio-investments {
+    grid-template-columns: 1fr;
+  }
+}

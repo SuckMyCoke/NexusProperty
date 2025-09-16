@@ -1,0 +1,178 @@
+@charset "utf-8";
+
+body {
+    background: linear-gradient(to bottom, #000080, #000000);
+    background: -webkit-linear-gradient(top, #000080, #000000);
+    background: -moz-linear-gradient(top, #000080, #000000);
+    background: -o-linear-gradient(top, #000080, #000000);
+    background: -ms-linear-gradient(top, #000080, #000000);
+    background-color: #000000;
+}
+
+/*       Topbackground       */
+.topbackground {
+    position: relative;
+    text-align: center;
+    z-index: 0;
+}
+
+#topbackgroundimg {
+    width: 100%; 
+    height: auto;
+    position: relative;
+    z-index: -1;
+}
+
+.top {
+    position: absolute;
+    top: 0;
+    right: 0; 
+    margin: 10px;
+}
+
+.top ul {
+    list-style-type: none;
+    margin: 0; 
+    padding: 0; 
+}
+
+.top li {
+    display: inline-block; 
+    margin-right: 4px;
+}
+
+.top a {
+    display: block;
+    padding: 5px 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+@media (max-width: 800px) {
+    .top li {
+        display: block; 
+    }
+}
+
+
+
+/*   CENTER TOP   */
+.centertop {
+    background-color: black; 
+    text-align: center; 
+}
+
+.centertop ul {
+    padding: 0; 
+    margin: 0; 
+}
+
+.centertop li {
+    display: inline-block; 
+    margin-right: 4px; 
+}
+
+.centertop a {
+    display: block; 
+    padding: 10px 20px; 
+    color: white; 
+    text-decoration: none; 
+}
+
+@media (max-width: 600px) {
+    .centretop li {
+        display: block; 
+        border-right: none; 
+    }
+}
+/* Hide the menu links by default */
+.menu-links {
+    display: none;
+}
+
+
+/* Style the picture menu icon */
+.menu-icon {
+    width: 50px; /* Adjust size as needed */
+    height: auto; /* Maintain aspect ratio */
+    cursor: pointer; /* Change cursor to pointer */
+}
+
+/* Show the menu links when the picture menu is hovered or clicked */
+.picture-menu:hover .menu-links,
+.picture-menu.clicked .menu-links {
+    display: block;
+}
+
+.background {
+    background-color: rgba(255, 255, 255, 0.404);
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    border-radius: 25px;
+    height: 70vh;
+    border: 3px solid white;
+}
+
+.user h2{
+    margin-left: 128px;
+    margin-top: -100px;
+    margin-bottom: -4px;
+}
+.pictureimg{
+    width : 10%;
+    margin: 20px;
+    margin-left: 30px;
+}
+
+.background p {
+    margin-left: 129px;
+}
+
+.level h2 {
+    margin-left: 600px;
+    margin-top: -150px;
+}
+
+
+.background2 {
+    background-color: #1B2838;
+    border-radius: 25px;
+    margin-top: 125px;
+    width: 92%;
+    margin-left: auto;
+    margin-right: auto;
+    
+  
+}
+
+.border1{
+    border: 3px solid blanchedalmond;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+
+.border1 h2{
+    margin-left: 20px;
+    color: white;
+}
+
+.border2{
+    border: 3px solid blanchedalmond;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    margin-top: -2px;
+    padding-bottom: 95px;
+}
+
+.border2 p{
+    color: white;
+    margin-left: 205px;
+    margin-top: 50px;
+    font-size: 18px;
+    
+}

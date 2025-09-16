@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexusPlay Trading</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/trading.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>NexusProperty Trading Platform</h1>
+    <nav>
+      <a href="NexusPlay.html">Home</a>
+      <a href="property.html">Properties</a>
+      <a href="trading.html" class="active">Trading</a>
+      <a href="login.html">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Trading Section -->
+  <main class="trading-container">
+    <section class="status" id="status-panel" style="margin-bottom:16px;">
+      <div>Network: <span id="status-chain">-</span></div>
+      <div>Account: <span id="status-account">-</span></div>
+      <div>PM Address: <span id="status-pm">-</span></div>
+      <div>PM Balance: <span id="status-pm-balance">-</span> ETH</div>
+      <button id="fund-pm-btn">Fund PM (0.2 ETH)</button>
+    </section>
+    <h2>Available Shares</h2>
+    <div style="margin: 12px 0;">
+      <button id="connect-wallet-btn">Connect Wallet</button>
+    </div>
+
+    <div class="market">
+      <p>Loading market...</p>
+    </div>
+
+    <h2>Wallet & Admin Actions</h2>
+    <div id="wallet-info"></div>
+    <button id="distribute-dividends-btn">Distribute Dividends</button>
+
+    <h2>Dividends</h2>
+    <div id="dividends-panel">
+      <p>Unclaimed dividends for selected property: <span id="unclaimed-dividends">-</span></p>
+      <label>
+        Property Token ID:
+        <input type="number" id="dividend-property-id" placeholder="e.g. 1" min="0" step="1" />
+      </label>
+      <button id="check-dividends-btn">Check</button>
+      <button id="claim-dividends-btn">Claim Dividends</button>
+    </div>
+
+    <h2>Admin Panel</h2>
+    <div id="admin-panel" style="display:none; border:1px solid #ccc; padding:12px; border-radius:8px;">
+      <h3>List Property On-Chain</h3>
+      <label>
+        Property DB Id:
+        <input type="text" id="admin-list-property-db-id" placeholder="Paste property _id here" />
+      </label>
+      <button id="admin-list-onchain-btn">List On-Chain</button>
+      <p id="admin-list-result"></p>
+
+      <h3>Update Share Price</h3>
+      <label>
+        Property DB Id:
+        <input type="text" id="admin-property-db-id" placeholder="Paste property _id here" />
+      </label>
+      <label>
+        New Price per Share (ETH):
+        <input type="number" id="admin-per-share-eth" placeholder="e.g. 0.01" min="0" step="0.0001" />
+      </label>
+      <button id="admin-update-share-price-btn">Update Price</button>
+      <p id="admin-price-result"></p>
+
+      <h3 style="margin-top:16px;">Liquidity Reserve</h3>
+      <label>
+        Reserve (bps 0-5000):
+        <input type="number" id="admin-reserve-bps" placeholder="e.g. 1000" min="0" max="5000" step="50" />
+      </label>
+      <button id="admin-update-reserve-btn">Update Reserve</button>
+      <p id="admin-reserve-result"></p>
+    </div>
+
+    <h2>Transaction History</h2>
+    <div id="transaction-history"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 NexusTrading. All rights reserved.</p>
+  </footer>
+
+  <script src="js/api-service.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/web3@4.16.0/dist/web3.min.js"></script>
+  <script src="js/web3-service.js"></script>
+  <script src="js/nav-auth.js"></script>
+  <script src="js/trading.js"></script>
+</body>
+</html>

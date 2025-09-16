@@ -1,0 +1,63 @@
+{
+  "name": "nexusplay-real-estate-dapp",
+  "version": "1.0.0",
+  "description": "Real Estate Fractionalization dApp with blockchain integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node enhanced-server.js",
+    "start-simple": "node simple-server.js",
+    "start-full": "node backend/server.js",
+    "dev": "nodemon enhanced-server.js",
+    "dev-full": "nodemon backend/server.js",
+    "migrate": "truffle migrate --network development",
+    "compile": "truffle compile",
+    "test": "truffle test",
+    "ganache": "ganache --deterministic --accounts 10 --host 0.0.0.0 --port 8545 --chain.chainId 1337",
+    "install-deps": "npm install",
+    "setup": "node backend/setup.js",
+    "reset": "node scripts/reset.js",
+    "fresh": "npm run reset; taskkill /F /IM node.exe >NUL 2>&1; truffle migrate --reset --network development; npm start"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.0",
+    "axios": "^1.6.2",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.1.0",
+    "fs-extra": "^11.2.0",
+    "helmet": "^8.1.0",
+    "ipfs-http-client": "^60.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "morgan": "^1.10.1",
+    "multer": "^1.4.5-lts.1",
+    "web3": "^4.16.0"
+  },
+  "devDependencies": {
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "ganache": "^7.9.1",
+    "nodemon": "^3.0.1",
+    "truffle": "^5.11.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nexusplay/real-estate-dapp.git"
+  },
+  "keywords": [
+    "blockchain",
+    "real-estate",
+    "fractionalization",
+    "dapp",
+    "ethereum",
+    "web3"
+  ],
+  "author": "NexusPlay Team",
+  "license": "MIT"
+}

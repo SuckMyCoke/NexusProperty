@@ -1,0 +1,70 @@
+.background {
+    position: relative; /* Position relative for absolute positioning of pseudo-element */
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../img/signup.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%; /* Decrease the size of the background image */
+    background-position: center;
+}
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    position: relative; /* Position relative for z-index stacking */
+    z-index: 1; /* Ensure the container is on top of the pseudo-element */
+    max-width: 80%;
+    width:500px;
+    height: 400px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background for the container */
+}
+
+.container h2 {
+    text-align: center;
+}
+
+.container label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.container input[type="text"],
+.container input[type="password"],
+.container input[type="email"],
+.container button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.container button[type="submit"] {
+    background-color: black;
+    font-size: 21px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    float: right;
+    margin-right: 150px;
+    width: 30%;
+}
+
+
+
+
+
